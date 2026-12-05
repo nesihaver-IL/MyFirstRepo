@@ -256,4 +256,5 @@ Run before reporting login or connectivity issues.
 Last Updated: 2026-10-04 (regenerated against .claude/skills/ + .claude/skills-archive/, -habits-dashboard (archived, superseded by Claude Code 360°))
 Total Skills: 27 active (.claude/skills/) + 8 archived (.claude/skills-archive/)
 Total Agents: 5
+Imported skill: anidoodle (.claude/skills/anidoodle/, see .claude/skills/ANIDOODLE-IMPORT.md)
 Status: ✅ Active
